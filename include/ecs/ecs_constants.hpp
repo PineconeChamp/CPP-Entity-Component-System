@@ -1,0 +1,8 @@
+#ifndef INCLUDE_ECS_ECS_CONSTANTS_HPP
+#define INCLUDE_ECS_ECS_CONSTANTS_HPP
+
+#include <stdint.h>
+
+static constexpr uint64_t MAXIMUM_ENTITY_COUNT = 100000;
+
+#endif // INCLUDE_ECS_ECS_CONSTANTS_HPP
